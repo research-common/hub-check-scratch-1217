@@ -104,3 +104,4 @@ jobs:
           fi
           echo "::error::base commit '$BASE' is not available for this $EVENT run; refusing to check the change under its own policy (CLI-CONTRACT H-12)."
           exit 2
+# a comment

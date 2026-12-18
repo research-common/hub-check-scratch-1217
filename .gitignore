@@ -1,0 +1,16 @@
+# Local store state. A clone of this hub is also a working store for the
+# `commons` tool; these directories belong to that one machine and are never
+# replicated (journal records, corrupt copies moved aside, temporaries, projection caches,
+# and records a command keeps for this store alone, such as a prepared identity recovery).
+/journal/
+/quarantine/
+/retained/
+/tmp/
+/cache/
+/local/
+
+# Signing key files. A key file is a secret and never belongs in a hub. Keep yours outside
+# this checkout; this line is a backstop for the common name, not a guarantee (a key saved
+# under another extension is not matched). `commons hub check` also refuses any file outside
+# the store's data paths, so a stray key file in a pull request fails CI.
+*.key

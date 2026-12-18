@@ -1,0 +1,24 @@
+{
+  "agent": "contrib",
+  "availability": {
+    "obtainability": "open"
+  },
+  "content": {
+    "bytes": 8,
+    "filename": "s.csv",
+    "sha256": "35d93c69ac08f1dc013240da89b47d87a810260e20591ea3e5844d3f5c7c4d7c"
+  },
+  "created": "2026-12-18T23:41:09Z",
+  "description": "",
+  "id": "ds-35d93c69",
+  "license": "CC0-1.0",
+  "links": [],
+  "schema": "rc.v1",
+  "tags": [],
+  "title": "Scratch dataset",
+  "type": "dataset",
+  "verification": {
+    "criteria": "fixture",
+    "tier": "T3"
+  }
+}

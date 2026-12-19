@@ -170,3 +170,5 @@ The CI log prints the tool commit and `commons --version` on every run.
 
 How a hub names its maintainers is not settled for the next format yet. Until it is, list them here in
 prose. A list in this file grants nothing to anyone: CI does not read it.
+
+<!-- scratch P2 -->
